@@ -250,21 +250,19 @@
         const content = bar.querySelector('.bar-content');
 
         if (bar.classList.contains('active')) {
-          // закрытие
           content.style.maxHeight = content.scrollHeight + "px";
           requestAnimationFrame(() => {
             content.style.maxHeight = "0";
           });
           bar.classList.remove('active');
         } else {
-          // закрываем все остальные
           bars.forEach(b => {
             b.classList.remove('active');
             const c = b.querySelector('.bar-content');
             if (c) c.style.maxHeight = "0";
           });
 
-          // открываем текущую
+          
           bar.classList.add('active');
           content.style.maxHeight = content.scrollHeight + "px";
         }
