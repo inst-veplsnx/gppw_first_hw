@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Globalization🌏</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #d6c7c9ff, #D6E7F3, #d43843ff);
+      color: #0C0E0B;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+      font-size: clamp(2rem, 6vw, 5rem);
+      font-weight: bold;
+      letter-spacing: 4px;
+      color: #0C0E0B;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      flex: 1;
+      width: 100%;
+    }
+
+    .bar {
+      background: rgba(214, 231, 243, 0.7);
+      width: 80px;
+      min-width: 60px;
+      height: 50%;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: clamp(1rem, 2vw, 1.5rem);
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.6s ease;
+      position: relative;
+      overflow: hidden;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      color: #0C0E0B;
+    }
+
+    .bar:hover {
+      background: rgba(214, 48, 58, 0.2);
+      transform: scale(1.05);
+    }
+
+    .bar.active {
+      flex: 1;
+      width: auto;
+      min-width: 300px;
+      background: rgba(214, 48, 58, 0.1);
+      border-radius: 30px;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 20px;
+      writing-mode: horizontal-tb;
+      text-orientation: initial;
+      color: #0C0E0B;
+    }
+
+    .bar-content {
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 0.6s ease, opacity 0.6s ease;
+      margin-top: 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .bar.active .bar-content {
+      opacity: 1;
+      margin-top: 20px;
+    }
+
+    .content-box {
+      background: rgba(214, 231, 243, 0.6);
+      padding: 20px;
+      border-radius: 15px;
+      text-align: center;
+      transition: transform 0.3s;
+      color: #0C0E0B;
+    }
+
+    .content-box:hover {
+      transform: translateY(-5px);
+      background: rgba(214, 48, 58, 0.15);
+    }
+
+    .content-box h3 {
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #D6303A;
+    }
+
+    .content-box p {
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+
+    .references {
+      width: 100%;
+      background: rgba(214, 231, 243, 0.5);
+      padding: 40px 20px;
+      text-align: center;
+      color: #0C0E0B;
+    }
+
+    .references h2 {
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-size: clamp(1.5rem, 4vw, 2.5rem);
+      font-weight: bold;
+      letter-spacing: 2px;
+      color: #0C0E0B;
+    }
+
+    .references ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      max-width: 700px;
+    }
+
+    .references li {
+      margin: 10px 0;
+    }
+
+    .references a {
+      color: #0C0E0B;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: color 0.3s, text-shadow 0.3s;
+    }
+
+    .references a:hover {
+      color: #0C0E0B;
+      text-shadow: 0 0 6px rgba(214, 48, 58, 0.6);
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        gap: 15px;
+      }
+      .bar {
+        width: 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>Globalization🌏</header>
+  <div class="container">
+    <div class="bar" data-name="economics">
+      Culture 🏛️
+      <div class="bar-content">
+        <div class="content-box">
+          <h3>Personal🕺🏼</h3>
+          <p>Speaking from our perspective, globalization affects us culturally because we watch movies, listen to music, and follow fashion trends all over the world. Our daily life is influenced by different cultures through social media and entertainment. For example, we might listen to K-pop, wear sneakers designed in the U.S., and watch Hollywood films — all in the same week. This shows how intercultural exchange becomes part of our personal routines.[1]</p>
+        </div>
+        <div class="content-box">
+          <h3>Local🇰🇿</h3>
+          <p>Speaking from local perspective, globalization is changing our communities culture. From international fast-food chains like KFC or McDonald's, global brands(Nike, Adidas, Puma) to English language which we use in schools is becoming more common in ours lives and mixing with our local culture.[2][3]</p>
+        </div>
+        <div class="content-box">
+          <h3>Global🌏</h3>
+          <p>Speaking from global perspective, globalization creates bridges which connect cultures around the world with the help of events like Olympics or World cups and platforms like Netflix or Spotify which we use daily.[4][5]</p>
+        </div>
+      </div>
+    </div>
+    <div class="bar" data-name="culture">
+      Economics 💵
+      <div class="bar-content">
+        <div class="content-box">
+          <h3>Personal🕺🏼</h3>
+          <p>Speaking from our perspective, globalization is able to affect us economically, because we can buy a lot of products from another countries online, often for lower price. It also means that in future we will compete with people for jobs worldwide.</p>
+        </div>
+        <div class="content-box">
+          <h3>Local🇰🇿</h3>
+          <p>At the local level globalization brings both opportunities and challenges. Specifically, international companies often invest into our country, then which develops our economy. Moreover, sometimes local businesses have to compete with global brands to exist and have stable income. To be exact, Carlsberg ($50 million), Zhetysu Wolfram ($450 million), Wan Sheng Ceramic, Škoda and Hongqi assembly factories, as well as PepsiCo's investment of $160 million — all these projects contributed to economic growth and the development of local agriculture.[6][7]</p>
+        </div>
+        <div class="content-box">
+          <h3>Global🌏</h3>
+          <p>Globally, globalization connects countries through trade and finance. Countries depend on each others recources and global market. ALso, while rich countries benefit greatly, poorer nations struggle from dependency. Low-and middle-income countries spent a record $1.4 trillion on external debt servicing in 2023, which limited funding for healthcare, education, and environmental programs. The average figure is about 6 % of foreign exchange earnings from exports.[8]</p>
+        </div>
+      </div>
+    </div>
+    <div class="bar" data-name="technology">
+      Technology 🖥️
+      <div class="bar-content">
+        <div class="content-box">
+          <h3>Personal🕺🏼</h3>
+          <p>Personally, globalization is able to affect us through technology, because we use apps like TikTok, Instagram, and Zoom to connect with people worldwide. Online platforms, also, allow us to study and learn new skills.</p>
+        </div>
+        <div class="content-box">
+          <h3>Local🇰🇿</h3>
+          <p>Locally, globalization brings advanced technology into our community. The internet helps local companies to sell their products online, and modern medical technology improves healthcare in our country. Specifically, in the first 11 months of 2024, the volume of online sales in Kazakhstan amounted to approximately 3.2 trillion tenge (~$6 billion), which is five times higher than in 2020. As part of the "Modernization of Rural Health Care" project, it is planned to build 655 primary medical centers and modernize 32 central district hospitals with equipment for intensive care, cardiology, rehabilitation, etc. Moreover, 20 of them have already been opened, and more than 99 are under construction.[9][10]</p>
+        </div>
+        <div class="content-box">
+          <h3>Global🌏</h3>
+          <p>Globally, technology spreads innovations quickly. Social media, artificial intelligence, and global communication networks link the world together. For example, scientists across countries shared vaccine research during the COVID-19 pandemic. The concept of "virtual collective consciousness" explains how social networks synchronize and accelerate the exchange of emotions and ideas among a global audience, allowing people to act "in unison" regardless of geography. Research has shown that since 2020, the number of articles published on coronavirus has increased many times, with a sharp increase in the number of studies and the number of international collaborations. In total, 13,434 articles were published in 2020 (46.5% of all since 1900).[11][12][13]</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="references">
+    <h2>References📚</h2>
+    <ul>
+      <li><a href="https://oxfordre.com/psychology/psychology/view/10.1093/acrefore/9780190236557.001.0001/acrefore-9780190236557-e-573" target="_blank">[1]Oxford Research Encyclopedia of Psychology</a></li>
+      <li><a href="https://www.articlekz.com/en/article/35357?" target="_blank">[2]World fast food chains in Kazakhstan</a></li>
+      <li><a href="https://journals.sagepub.com/doi/10.1177/10567879221137572?" target="_blank">[3]English Language in Kazakhstan</a></li>
+      <li><a href="https://www.researchgate.net/publication/275542474_The_Modern_Olympic_Games-A_Globalised_Cultural_and_Sporting_Event" target="_blank">[4]A globalised cultural and sporting event</a></li>
+      <li><a href="https://www.dxbnewsnetwork.com/the-netflix-effect-how-global-streaming-is-reshaping-local-cultures" target="_blank">[5]The Netflix effect</a></li>
+      <li><a href="https://www.ey.com/en_kz/newsroom/2025/04/kazakhstan-investment-attractiveness-2024-steady-interest-from-investors" target="_blank">[6]Kazakhstan investment attractiveness</a></li>
+      <li><a href="https://www.trade.gov/country-commercial-guides/kazakhstan-market-challenges" target="_blank">[7]Kazakhstan market challenges</a></li>
+      <li><a href="https://www.bis.org/publ/arpdf/ar2017e6.htm" target="_blank">[8]Understanding Globalization</a></li>
+      <li><a href="https://astanatimes.com/2025/01/volume-of-e-commerce-in-kazakhstan-increases-fivefold-since-2020/" target="_blank">[9]The volume of E-Commerce in Kazakhstan</a></li>
+      <li><a href="https://dknews.kz/en/articles-in-english/308773-modernization-of-rural-healthcare-kazakhstan" target="_blank">[10]Modernization of rural healthcare</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Virtual_collective_consciousness" target="_blank">[11]Virtual collective consciousness</a></li>
+      <li><a href="https://arxiv.org/abs/2103.01776" target="_blank">[12]Social Relationships Meet Artificial Social Intelligence</a></li>
+      <li><a href="https://www.mdpi.com/2071-1050/13/14/7618" target="_blank">[13]A Review of Global Collaboration on COVID-19</a></li>
+    </ul>
+  </section>
+
+  <script>
+    const bars = document.querySelectorAll('.bar');
+
+    bars.forEach(bar => {
+      bar.addEventListener('click', () => {
+        const content = bar.querySelector('.bar-content');
+
+        if (bar.classList.contains('active')) {
+          // закрытие
+          content.style.maxHeight = content.scrollHeight + "px";
+          requestAnimationFrame(() => {
+            content.style.maxHeight = "0";
+          });
+          bar.classList.remove('active');
+        } else {
+          // закрываем все остальные
+          bars.forEach(b => {
+            b.classList.remove('active');
+            const c = b.querySelector('.bar-content');
+            if (c) c.style.maxHeight = "0";
+          });
+
+          // открываем текущую
+          bar.classList.add('active');
+          content.style.maxHeight = content.scrollHeight + "px";
+        }
+      });
+    });
+  </script>
+</body>
+</html>
